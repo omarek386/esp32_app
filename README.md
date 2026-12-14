@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=210&section=header&text=ESP32%20Pin%20Control&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Clean%20Architecture%20Client%20for%20ESP32%20Wi-Fi%20GPIO%20Control%20%26%20Monitoring&descSize=16&descAlignY=58" width="100%" alt="ESP32 Pin Control Banner" />
+<img src="assets/banner.svg" width="100%" alt="ESP32 Pin Control Banner" />
 
 <br />
 
@@ -459,5 +459,5 @@ esp32_app/
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,50:396685,100:21384A&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="assets/footer.svg" width="100%" alt="Footer Wave" />
 </div>
